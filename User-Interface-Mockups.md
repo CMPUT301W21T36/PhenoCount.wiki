@@ -1,2 +1,2 @@
 Welcome to the PhenoCount wiki!
-![](https://raw.githubusercontent.com/CMPUT301W21T36/PhenoCount/main/storyboard_downscale.png)
+![](https://github.com/CMPUT301W21T36/PhenoCount/blob/main/storyboard_downscale.png)
