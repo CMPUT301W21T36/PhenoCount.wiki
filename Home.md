@@ -12,6 +12,9 @@
 * [[User Interface Mockups]]
 
 ## Project Part 2
+
+### [JavaDocs](https://github.com/CMPUT301W21T36/PhenoCount/tree/main/code/javadocs)
+
 ### User Stories Implemented
 
 * ### Experiment
