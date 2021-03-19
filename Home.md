@@ -1,4 +1,12 @@
 # Welcome to the PhenoCount wiki!
+## Team members
+* Ananya Rao
+* Anisha Sethumadhavan
+* Anthony Ma
+* Charffy Wang
+* Caleb Lonson
+* Mohammed Marzookh Farook
+
 ## Project Part 1
 * [[Object Oriented Analysis (UML)]]
 * [[User Interface Mockups]]
@@ -24,6 +32,8 @@
   * [US 06.01.01](https://github.com/CMPUT301W21T36/PhenoCount/issues/20#issue-812222440)
   * [US 06.02.01](https://github.com/CMPUT301W21T36/PhenoCount/issues/21#issue-812222767)
   * [US 06.03.01](https://github.com/CMPUT301W21T36/PhenoCount/issues/22#issue-812223007)
+
+
 
 
 
