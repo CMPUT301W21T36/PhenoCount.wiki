@@ -5,7 +5,7 @@
 
 ## Project Part 2
 User Stories Implemented
-* US 01.01.01
+* [US 01.01.01](https://github.com/CMPUT301W21T36/PhenoCount/issues/1#issue-811500063)
 * US 01.05.01
 * US 02.01.01
 * US 02.02.01
