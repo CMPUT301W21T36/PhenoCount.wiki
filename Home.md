@@ -1,9 +1,9 @@
 # Welcome to the PhenoCount wiki!
-##Project Part 1
+## Project Part 1
 * [[Object Oriented Analysis (UML)]]
 * [[User Interface Mockups]]
 
-##Project Part 2
+## Project Part 2
 User Stories Implemented
 * US 01.01.01
 * US 01.05.01
