@@ -16,7 +16,12 @@
 * Anthony
 * Caleb
 * Charffy:
-* Marzookh: Trial functionalities and debugging
+* Marzookh: 
+  * Adding different types of trials
+  * Seeing results for recorded trials
+  * Three dot menu navigation
+  * Integration with Firebase
+  * Abstraction of Trial Class
 
 ## Project Part 4
 * Ananya
@@ -27,6 +32,12 @@
 * Anthony
 * Caleb
 * Charffy:
-* Marzookh: Finished trial user stories and code testing
+* Marzookh: 
+  * See stats for recorded trials
+  * Ignore certain experimenters
+  * Worked on UI
+  * Added required testing
+
+
 
 
