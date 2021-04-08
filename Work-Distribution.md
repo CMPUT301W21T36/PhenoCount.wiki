@@ -8,6 +8,10 @@
 
 ## Project Part 3
 * Ananya
+  * Adding a Location to trials.
+  * Warning for experiments with Location.
+  * Worked on UI.
+  * Added Required testing
 * Anisha
 * Anthony
 * Caleb
@@ -16,9 +20,13 @@
 
 ## Project Part 4
 * Ananya
+  * Maps showing trials' locations. 
+  * Plots for experiment's results.
+  * Worked on UI + navigation drawer implementation.
 * Anisha
 * Anthony
 * Caleb
 * Charffy:
 * Marzookh: Finished trial user stories and code testing
+
 
