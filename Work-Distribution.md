@@ -12,7 +12,7 @@
 * Anthony
 * Caleb
 * Charffy:
-* Marzookh
+* Marzookh: Trial functionalities and debugging
 
 ## Project Part 4
 * Ananya
@@ -20,5 +20,5 @@
 * Anthony
 * Caleb
 * Charffy:
-* Marzookh
+* Marzookh: Finished trial user stories and code testing
 
