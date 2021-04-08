@@ -15,7 +15,7 @@
 * Anisha
 * Anthony
 * Caleb
-* Charffy:
+* Charffy: implement functionalities and test related with discussion forum(Question & Reply)
 * Marzookh: 
   * Adding different types of trials
   * Seeing results for recorded trials
