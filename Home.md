@@ -16,29 +16,28 @@ PhenoCount, short for Phenomena Counter, is a mobile application that allows cro
 
 ## Project Part 3
 
-### [JavaDocs](https://github.com/CMPUT301W21T36/PhenoCount/tree/main/code/javadocs)
-### [[Work Distribution]]
-### User Stories Implemented
-
-* ### Experiment
-  * [US 01.01.01](https://github.com/CMPUT301W21T36/PhenoCount/issues/1#issue-811500063)
-  * [US 01.05.01](https://github.com/CMPUT301W21T36/PhenoCount/issues/5#issue-811502271)
-* ### Discussion
-  * [US 02.01.01](https://github.com/CMPUT301W21T36/PhenoCount/issues/9#issue-811507432)
-  * [US 02.02.01 and US 02.03.01](https://github.com/CMPUT301W21T36/PhenoCount/issues/11#issue-811508457)
-* ### QR code
-  * [US 03.01.01(only for trials)](https://github.com/CMPUT301W21T36/PhenoCount/issues/12#issue-811509060)
-  * [US 03.02.01](https://github.com/CMPUT301W21T36/PhenoCount/issues/13#issue-811510210)
-  * [US 03.03.01](https://github.com/CMPUT301W21T36/PhenoCount/issues/14#issue-811525349)
-* ### User Profile
-  * [US 04.01.01](https://github.com/CMPUT301W21T36/PhenoCount/issues/15#issue-812218880)
-  * [US 04.02.01](https://github.com/CMPUT301W21T36/PhenoCount/issues/17#issue-812219973)
-* ### Searching
-  * [US 05.02.01](https://github.com/CMPUT301W21T36/PhenoCount/issues/19#issue-812221462)
-* ### Location
-  * [US 06.01.01](https://github.com/CMPUT301W21T36/PhenoCount/issues/20#issue-812222440)
-  * [US 06.02.01](https://github.com/CMPUT301W21T36/PhenoCount/issues/21#issue-812222767)
-  * [US 06.03.01](https://github.com/CMPUT301W21T36/PhenoCount/issues/22#issue-812223007)
+* [JavaDocs](https://github.com/CMPUT301W21T36/PhenoCount/tree/main/code/javadocs)
+* [[Work Distribution]]
+* User Stories Implemented
+  * Experiment
+    * [US 01.01.01](https://github.com/CMPUT301W21T36/PhenoCount/issues/1#issue-811500063)
+    * [US 01.05.01](https://github.com/CMPUT301W21T36/PhenoCount/issues/5#issue-811502271)
+  * Discussion
+    * [US 02.01.01](https://github.com/CMPUT301W21T36/PhenoCount/issues/9#issue-811507432)
+    * [US 02.02.01 and US 02.03.01](https://github.com/CMPUT301W21T36/PhenoCount/issues/11#issue-811508457)
+  * QR code
+    * [US 03.01.01(only for trials)](https://github.com/CMPUT301W21T36/PhenoCount/issues/12#issue-811509060)
+    * [US 03.02.01](https://github.com/CMPUT301W21T36/PhenoCount/issues/13#issue-811510210)
+    * [US 03.03.01](https://github.com/CMPUT301W21T36/PhenoCount/issues/14#issue-811525349)
+  * User Profile
+    * [US 04.01.01](https://github.com/CMPUT301W21T36/PhenoCount/issues/15#issue-812218880)
+    * [US 04.02.01](https://github.com/CMPUT301W21T36/PhenoCount/issues/17#issue-812219973)
+  * Searching
+    * [US 05.02.01](https://github.com/CMPUT301W21T36/PhenoCount/issues/19#issue-812221462)
+  * Location
+    * [US 06.01.01](https://github.com/CMPUT301W21T36/PhenoCount/issues/20#issue-812222440)
+    * [US 06.02.01](https://github.com/CMPUT301W21T36/PhenoCount/issues/21#issue-812222767)
+    * [US 06.03.01](https://github.com/CMPUT301W21T36/PhenoCount/issues/22#issue-812223007)
 
 ## Project Part 4
 
