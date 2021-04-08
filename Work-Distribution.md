@@ -31,7 +31,7 @@
 * Anisha
 * Anthony
 * Caleb
-* Charffy:
+* Charffy: implement extra functionalities related with discussion forum and user profile; UI design.
 * Marzookh: 
   * See stats for recorded trials
   * Ignore certain experimenters
