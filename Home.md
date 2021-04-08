@@ -18,7 +18,7 @@ PhenoCount, short for Phenomena Counter, is a mobile application that allows cro
 
 * [JavaDocs](https://github.com/CMPUT301W21T36/PhenoCount/tree/main/code/javadocs)
 * [[Work Distribution]]
-* User Stories Implemented
+* ### User Stories Implemented
   * Experiment
     * [US 01.01.01](https://github.com/CMPUT301W21T36/PhenoCount/issues/1#issue-811500063)
     * [US 01.05.01](https://github.com/CMPUT301W21T36/PhenoCount/issues/5#issue-811502271)
