@@ -52,7 +52,7 @@
   * [US 01.07.01](https://github.com/CMPUT301W21T36/PhenoCount/issues/8#issue-811503731)
   * [US 01.09.01](https://github.com/CMPUT301W21T36/PhenoCount/issues/7#issue-811503184)
 * ### QR code
-  * [US 03.01.01(for experiments)](https://github.com/CMPUT301W21T36/PhenoCount/issues/12#issue-811509060)
+  * [US 03.01.01 (for experiments)](https://github.com/CMPUT301W21T36/PhenoCount/issues/12#issue-811509060)
 * ### User Profile
   * [US 04.03.01](https://github.com/CMPUT301W21T36/PhenoCount/issues/17#issue-812219973)
   * [US 04.04.01](https://github.com/CMPUT301W21T36/PhenoCount/issues/29#issue-835394644)
