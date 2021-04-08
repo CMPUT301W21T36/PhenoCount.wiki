@@ -12,11 +12,12 @@ PhenoCount, short for Phenomena Counter, is a mobile application that allows cro
 ## Project Part 2
 * [[Object Oriented Analysis (UML)]]
 * [[User Interface Mockups]]
+* [[Work Distribution]]
 
 ## Project Part 3
 
 ### [JavaDocs](https://github.com/CMPUT301W21T36/PhenoCount/tree/main/code/javadocs)
-
+### [[Work Distribution]]
 ### User Stories Implemented
 
 * ### Experiment
@@ -42,7 +43,7 @@ PhenoCount, short for Phenomena Counter, is a mobile application that allows cro
 ## Project Part 4
 
 ### [JavaDocs]()
-
+### [[Work Distribution]]
 ### User Stories Implemented
 
 * ### Experiment
