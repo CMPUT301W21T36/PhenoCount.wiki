@@ -25,7 +25,13 @@
   * Finished generating QR codes for experiments
   * Finished scanning Barcodes to act as a trial
   * Worked on the GUI
-* Caleb
+* Caleb:
+  * Made and worked with queries related to User collection.
+  * Created UID for users without them having to sign in and create a profile.
+  * Profile was made so the users could add individuality to their profile if they choose to do so.
+  * Provided a browsing feature without searching at this time.
+  * Worked on GUI.
+  * Added related test cases.
 * Charffy: 
   * Allow users to ask questions about an experiment.
   * Allow users to browse replies a question has.
@@ -58,7 +64,11 @@
   * Finished histograms for all trials types
   * Finished functionality to search by scanning a QR code
   * Worked on the GUI
-* Caleb
+* Caleb:
+  * Finished the searching with a keyword to retrieve related keywords.
+  * Updated GUI
+  * Added more test cases
+  * Fixed issue related to profile where the user is no longer required to change their profile for first login
 * Charffy: 
   * Display reply numbers for a question in the discussion forum.
   * Display user profile when a user is clicked. 
