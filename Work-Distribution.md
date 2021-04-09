@@ -13,6 +13,13 @@
   * Worked on UI.
   * Added Required testing
 * Anisha
+  * Publishing an experiment.
+  * Displaying the owner's published experiments.
+  * Displaying the contents of an experiment.
+  * Added Required testing.
+  * Specifying if geolocation is required or not for trials.
+  * Firestore queries
+  * Worked on the GUI
 * Anthony
 * Caleb
 * Charffy: implement functionalities and test related with discussion forum(Question & Reply)
@@ -29,6 +36,14 @@
   * Plots for experiment's results.
   * Worked on UI + navigation drawer implementation.
 * Anisha
+  * Edit an experiment.
+  * End an experiment.
+  * Subscribe an experiment and displaying the subscribed experiment list of the current user.
+  * Unpublish an experiment.
+  * Republish an experiment.
+  * Unsubscribe an experiment.
+  * Color coded experiments based on their type and status along with legend for the same.
+  * Worked on the GUI
 * Anthony
 * Caleb
 * Charffy: implement extra functionalities related with discussion forum and user profile; UI design.
