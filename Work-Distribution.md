@@ -22,7 +22,12 @@
   * Worked on the GUI
 * Anthony
 * Caleb
-* Charffy: implement functionalities and test related with discussion forum(Question & Reply)
+* Charffy: 
+  * Allow users to ask questions about an experiment.
+  * Allow users to browse replies a question has.
+  * Build controllers to manage database and discussion forum.
+  * Add related test case.
+  * Work on the related UI and documents. 
 * Marzookh: 
   * Adding different types of trials
   * Seeing results for recorded trials
@@ -46,7 +51,13 @@
   * Worked on the GUI
 * Anthony
 * Caleb
-* Charffy: implement extra functionalities related with discussion forum and user profile; UI design.
+* Charffy: 
+  * Display reply numbers for a question in the discussion forum.
+  * Display user profile when a user is clicked. 
+  * Make a new icon for the app. 
+  * Create a splash screen for the app.
+  * Add an animation before displaying the map of trials.
+  * Create hint UI for several activities. 
 * Marzookh: 
   * See stats for recorded trials
   * Ignore certain experimenters
