@@ -57,7 +57,7 @@ Target audience :
     * [US 04.03.01](https://github.com/CMPUT301W21T36/PhenoCount/issues/17#issue-812219973)
     * [US 04.04.01](https://github.com/CMPUT301W21T36/PhenoCount/issues/29#issue-835394644)
   * Searching
-   * [US 05.01.01](https://github.com/CMPUT301W21T36/PhenoCount/issues/18#issue-812220959)
+    * [US 05.01.01](https://github.com/CMPUT301W21T36/PhenoCount/issues/18#issue-812220959)
   * Location
-   * [US 06.04.01](https://github.com/CMPUT301W21T36/PhenoCount/issues/23#issue-812223291)
+    * [US 06.04.01](https://github.com/CMPUT301W21T36/PhenoCount/issues/23#issue-812223291)
   
