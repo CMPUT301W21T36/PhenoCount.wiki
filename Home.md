@@ -1,5 +1,6 @@
 # Welcome to the PhenoCount wiki!
 PhenoCount, short for Phenomena Counter, is a mobile application that allows crowd-sourced testing of phenomena. 
+Target audience :
 
 ## Team members
 * Ananya Rao
