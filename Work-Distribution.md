@@ -21,6 +21,10 @@
   * Firestore queries
   * Worked on the GUI
 * Anthony
+  * Finished generating QR codes for trials
+  * Finished generating QR codes for experiments
+  * Finished scanning Barcodes to act as a trial
+  * Worked on the GUI
 * Caleb
 * Charffy: 
   * Allow users to ask questions about an experiment.
@@ -50,6 +54,10 @@
   * Color coded experiments based on their type and status along with legend for the same.
   * Worked on the GUI
 * Anthony
+  * Finished scanning QR codes to add a trial
+  * Finished histograms for all trials types
+  * Finished functionality to search by scanning a QR code
+  * Worked on the GUI
 * Caleb
 * Charffy: 
   * Display reply numbers for a question in the discussion forum.
