@@ -1,6 +1,5 @@
 # Welcome to the PhenoCount wiki!
-PhenoCount, short for Phenomena Counter, is a mobile application that allows crowd-sourced testing of phenomena. 
-Target audience :
+Our application PhenoCount, short for Phenomena Counter, is a mobile application that allows for crowdsourcing of phenomena. Looking to inspire others to get involved in research and scientific observation, we designed an easy to learn, simple layout, application that provides the essentials. We sought to provide a convenient and streamlined process for anyone to both contribute to, and receive contribution for their created experiments. However, we did develop our application with keeping a more younger and casual user in mind, and not so much a tenured researcher at a post-secondary institution. We are hopeful to see our application encouraging others to get involved in science and develop a critical thinking mindset. PhenoCount opens up a whole new world in your hands and will allow you to create, connect, and converse with others on phenomena happening across the globe.
 
 ## Team members
 * Ananya Rao
